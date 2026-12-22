@@ -1,0 +1,35 @@
+name: Capturar fluxos dos projetos (temporario)
+
+on:
+  push:
+    branches: ["arena/9e0489bd-portifolio"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  capturar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar navegador de captura
+        run: |
+          python -m pip install --quiet playwright
+          python -m playwright install --with-deps chromium
+      - name: Capturar os frames dos fluxos
+        run: python capturar_fluxos.py
+      - name: Guardar capturas nesta branch temporaria
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add telas-fluxo/*.png
+          if git diff --cached --quiet; then
+            echo "sem mudancas para guardar"
+          else
+            git commit -m "Frames temporarios dos fluxos"
+            git push origin "HEAD:${{ github.ref_name }}"
+          fi
