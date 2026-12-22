@@ -1,5 +1,6 @@
 /* Portfólio do Lucas Rangel — estilos simples, sem dependências.
-   Para mudar cores ou espaçamentos, edite as variáveis abaixo. */
+   Para mudar cores ou espaçamentos, edite as variáveis abaixo.
+   Visual de "arquivo pessoal": papel quente, tinta e lombadas de livro. */
 
 :root {
   --fundo: #f7f5ef;
@@ -26,7 +27,10 @@ html {
 
 body {
   margin: 0;
-  background: var(--fundo);
+  background-color: var(--fundo);
+  /* textura de papel pontilhada, bem discreta */
+  background-image: radial-gradient(#e7e0cd 1px, transparent 1.3px);
+  background-size: 22px 22px;
   color: var(--texto);
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.0625rem;
@@ -48,7 +52,7 @@ body {
   background: var(--texto);
   color: #fff;
   border-radius: 0 0 0.5rem 0.5rem;
-  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
 }
 
 .skip-link:focus-visible {
@@ -62,18 +66,19 @@ body {
 h1,
 h2,
 h3 {
-  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
   line-height: 1.25;
   color: var(--texto);
 }
 
 h1 {
-  font-size: clamp(2rem, 6vw, 2.75rem);
-  margin: 0 0 1rem;
+  font-size: clamp(2.1rem, 6vw, 2.9rem);
+  margin: 0 0 0.75rem;
+  letter-spacing: -0.01em;
 }
 
 h2 {
-  font-size: clamp(1.5rem, 4vw, 1.9rem);
+  font-size: clamp(1.55rem, 4vw, 1.95rem);
   margin: 3rem 0 1.25rem;
   padding-top: 1.5rem;
   border-top: 2px solid var(--borda);
@@ -81,7 +86,7 @@ h2 {
 
 h3 {
   font-size: 1.3rem;
-  margin: 0 0 0.5rem;
+  margin: 0;
 }
 
 p {
@@ -93,34 +98,116 @@ p {
   line-height: 1.45;
 }
 
+/* Capa / ilustração de abertura */
+.capa {
+  margin: 1.5rem 0 1.75rem;
+}
+
+.capa img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border: 1px solid var(--borda);
+  border-radius: 0.9rem;
+  box-shadow: 0 12px 32px rgba(74, 56, 24, 0.14);
+}
+
+/* Símbolos desenhados (decorativos, escondidos de leitores de tela) */
+.icone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 2.9rem;
+  height: 2.9rem;
+  border-radius: 0.7rem;
+  border: 1.5px solid var(--acento, var(--borda));
+  background: var(--cartao);
+  color: var(--acento, var(--rotulo));
+}
+
+.icone svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+/* Os quatro gestos em cartões */
 .gestos {
-  margin: 0 0 1rem;
-  padding-left: 1.4rem;
+  list-style: none;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 0.9rem;
 }
 
 .gestos li {
-  margin-bottom: 0.4rem;
+  background: var(--cartao);
+  border: 1px solid var(--borda);
+  border-top: 4px solid var(--acento, var(--rotulo));
+  border-radius: 0.75rem;
+  padding: 1.1rem 1.15rem;
 }
 
-.gestos strong {
-  color: var(--rotulo);
+.gestos .icone {
+  display: flex;
+  margin-bottom: 0.65rem;
 }
+
+.gestos li:nth-child(1) { --acento: #7a4a21; }
+.gestos li:nth-child(2) { --acento: #375f4a; }
+.gestos li:nth-child(3) { --acento: #2f4f6f; }
+.gestos li:nth-child(4) { --acento: #8a3324; }
 
 .abertura-secao {
   color: var(--texto-suave);
 }
 
-/* Cartões dos projetos */
+/* Cartões dos projetos, com lombada colorida à esquerda */
 .projeto {
   background: var(--cartao);
   border: 1px solid var(--borda);
+  border-left: 6px solid var(--acento, var(--borda));
   border-radius: 0.75rem;
   padding: 1.5rem;
   margin-bottom: 1.5rem;
 }
 
+.projeto-topo {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 0.6rem;
+}
+
+/* Uma cor de lombada por projeto em destaque */
+section[aria-labelledby="destaques-titulo"] .projeto:nth-of-type(1) { --acento: #7a4a21; }
+section[aria-labelledby="destaques-titulo"] .projeto:nth-of-type(2) { --acento: #8a3324; }
+section[aria-labelledby="destaques-titulo"] .projeto:nth-of-type(3) { --acento: #375f4a; }
+section[aria-labelledby="destaques-titulo"] .projeto:nth-of-type(4) { --acento: #2f4f6f; }
+section[aria-labelledby="destaques-titulo"] .projeto:nth-of-type(5) { --acento: #6d3b5e; }
+section[aria-labelledby="destaques-titulo"] .projeto:nth-of-type(6) { --acento: #8a6d1f; }
+section[aria-labelledby="destaques-titulo"] .projeto:nth-of-type(7) { --acento: #4a4458; }
+section[aria-labelledby="destaques-titulo"] .projeto:nth-of-type(8) { --acento: #5f6f3a; }
+
+/* Em construção: mais discreto, mas continua visível e legível */
+.projeto--construcao {
+  background: var(--construcao);
+  border-style: dashed;
+  border-color: var(--borda-construcao);
+  border-left: 6px solid var(--acento, var(--borda-construcao));
+}
+
+.projeto--construcao .frase {
+  font-weight: 400;
+}
+
+section[aria-labelledby="construcao-titulo"] .projeto:nth-of-type(1) { --acento: #6b5b3e; }
+section[aria-labelledby="construcao-titulo"] .projeto:nth-of-type(2) { --acento: #51476b; }
+
 .projeto .frase {
-  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
   font-size: 1.08rem;
   font-weight: 600;
   line-height: 1.5;
@@ -135,10 +222,10 @@ p {
 }
 
 .projeto dt {
-  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-  font-size: 0.82rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.85rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--rotulo);
   margin-bottom: 0.2rem;
@@ -147,17 +234,6 @@ p {
 .projeto dd {
   margin: 0;
   color: var(--texto-suave);
-}
-
-/* Em construção: mais discreto, mas continua visível e legível */
-.projeto--construcao {
-  background: var(--construcao);
-  border-style: dashed;
-  border-color: var(--borda-construcao);
-}
-
-.projeto--construcao .frase {
-  font-weight: 400;
 }
 
 /* Links dos projetos: área de toque confortável no celular */
@@ -190,7 +266,7 @@ a {
   padding: 0.55rem 1rem;
   border: 1px solid var(--link);
   border-radius: 999px;
-  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-size: 0.95rem;
   font-weight: 600;
   text-decoration: none;
@@ -238,6 +314,14 @@ main:focus-visible {
 
   .cabecalho {
     padding-top: 1.75rem;
+  }
+
+  .capa img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .gestos {
+    grid-template-columns: 1fr;
   }
 
   .projeto {
