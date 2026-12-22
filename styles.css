@@ -1,0 +1,270 @@
+/* Portfólio do Lucas Rangel — estilos simples, sem dependências.
+   Para mudar cores ou espaçamentos, edite as variáveis abaixo. */
+
+:root {
+  --fundo: #f7f5ef;
+  --cartao: #fffdf8;
+  --construcao: #f3efe3;
+  --texto: #20242a;
+  --texto-suave: #44474d;
+  --rotulo: #5f430f;
+  --link: #7a3b06;
+  --borda: #ddd5c3;
+  --borda-construcao: #b9ab8d;
+  --foco: #0b4f8a;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+.container {
+  width: min(46rem, 100% - 2.5rem);
+  margin-inline: auto;
+}
+
+/* Link para pular direto ao conteúdo, visível ao navegar pelo teclado */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 10;
+  padding: 0.75rem 1rem;
+  background: var(--texto);
+  color: #fff;
+  border-radius: 0 0 0.5rem 0.5rem;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.skip-link:focus-visible {
+  top: 0;
+}
+
+.cabecalho {
+  padding-top: 2.5rem;
+}
+
+h1,
+h2,
+h3 {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.25;
+  color: var(--texto);
+}
+
+h1 {
+  font-size: clamp(2rem, 6vw, 2.75rem);
+  margin: 0 0 1rem;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 4vw, 1.9rem);
+  margin: 3rem 0 1.25rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid var(--borda);
+}
+
+h3 {
+  font-size: 1.3rem;
+  margin: 0 0 0.5rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+.apresentacao {
+  font-size: clamp(1.2rem, 3.5vw, 1.45rem);
+  line-height: 1.45;
+}
+
+.gestos {
+  margin: 0 0 1rem;
+  padding-left: 1.4rem;
+}
+
+.gestos li {
+  margin-bottom: 0.4rem;
+}
+
+.gestos strong {
+  color: var(--rotulo);
+}
+
+.abertura-secao {
+  color: var(--texto-suave);
+}
+
+/* Cartões dos projetos */
+.projeto {
+  background: var(--cartao);
+  border: 1px solid var(--borda);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.projeto .frase {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.projeto dl {
+  margin: 0;
+}
+
+.projeto dl > div {
+  margin-bottom: 0.9rem;
+}
+
+.projeto dt {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--rotulo);
+  margin-bottom: 0.2rem;
+}
+
+.projeto dd {
+  margin: 0;
+  color: var(--texto-suave);
+}
+
+/* Em construção: mais discreto, mas continua visível e legível */
+.projeto--construcao {
+  background: var(--construcao);
+  border-style: dashed;
+  border-color: var(--borda-construcao);
+}
+
+.projeto--construcao .frase {
+  font-weight: 400;
+}
+
+/* Links dos projetos: área de toque confortável no celular */
+.links {
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.links li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.18em;
+}
+
+.links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--link);
+  border-radius: 999px;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  background: transparent;
+}
+
+.links a:hover {
+  background: var(--link);
+  color: #fff;
+}
+
+.nota {
+  font-size: 0.95rem;
+  color: var(--texto-suave);
+}
+
+/* Foco visível para quem navega pelo teclado */
+a:focus-visible,
+main:focus-visible {
+  outline: 3px solid var(--foco);
+  outline-offset: 3px;
+}
+
+/* Fechamento */
+.fechamento {
+  margin-top: 1rem;
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+  border-top: 2px solid var(--borda);
+}
+
+.fechamento a {
+  overflow-wrap: anywhere;
+}
+
+/* Telas estreitas (celular) */
+@media (max-width: 35rem) {
+  body {
+    font-size: 1.05rem;
+  }
+
+  .container {
+    width: calc(100% - 2rem);
+  }
+
+  .cabecalho {
+    padding-top: 1.75rem;
+  }
+
+  .projeto {
+    padding: 1.15rem;
+  }
+
+  .links a {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .links li {
+    width: 100%;
+  }
+
+  .links li a {
+    width: 100%;
+  }
+}
+
+/* Respeita quem prefere pouco ou nenhum movimento */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
