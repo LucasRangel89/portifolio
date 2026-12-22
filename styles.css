@@ -305,26 +305,24 @@ section[aria-labelledby="construcao-titulo"] .projeto:nth-of-type(2) { --acento:
   object-position: top center;
 }
 
-/* Capa simples (quando a captura mostraria dados pessoais) */
-.capa-simples {
-  aspect-ratio: 16 / 10;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: linear-gradient(135deg, #9c4630, #7a2d1e);
+/* Animacoes de fluxo dos projetos (GIF em loop, sem som).
+   Para quem prefere movimento reduzido, vale a imagem parada reserva. */
+.gif-projeto {
+  display: block;
 }
 
-.icone-capa {
-  width: 5rem;
-  height: 5rem;
-  border-color: rgba(255, 253, 248, 0.8);
-  background: rgba(255, 253, 248, 0.1);
-  color: #fffdf8;
+.fallback-projeto {
+  display: none !important;
 }
 
-.icone-capa svg {
-  width: 2.6rem;
-  height: 2.6rem;
+@media (prefers-reduced-motion: reduce) {
+  .gif-projeto {
+    display: none !important;
+  }
+
+  .fallback-projeto {
+    display: block !important;
+  }
 }
 
 .projeto .frase {
@@ -448,6 +446,16 @@ main:focus-visible {
 
   .cabecalho {
     padding-top: 2.25rem;
+  }
+
+  .fluxo-diario {
+    gap: 0.3rem;
+  }
+
+  .fluxo-numero {
+    width: 1.35rem;
+    height: 1.35rem;
+    font-size: 0.8rem;
   }
 
   .gestos {
