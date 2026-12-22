@@ -9,6 +9,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: write
 
 concurrency:
   group: "pages"
@@ -27,6 +28,26 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Remover artefatos anteriores desta execução
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { data } = await github.rest.actions.listArtifactsForRun({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              run_id: context.runId,
+              per_page: 100,
+            });
+            for (const artifact of data.artifacts) {
+              if (artifact.name === 'github-pages') {
+                core.info(`Apagando artefato anterior ${artifact.id} para não duplicar nesta tentativa.`);
+                await github.rest.actions.deleteArtifact({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  artifact_id: artifact.id,
+                });
+              }
+            }
       - name: Preparar os arquivos da página
         uses: actions/upload-pages-artifact@v3
         with:
