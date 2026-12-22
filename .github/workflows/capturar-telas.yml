@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   capturar:
@@ -22,6 +22,17 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Capturar a tela inicial de cada projeto
         run: python capturar_telas.py
+      - name: Guardar capturas nesta branch temporaria
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add telas-capturadas/*.png
+          if git diff --cached --quiet; then
+            echo "sem mudancas para guardar"
+          else
+            git commit -m "Capturas temporarias dos projetos"
+            git push origin "HEAD:${{ github.ref_name }}"
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: telas-projetos
