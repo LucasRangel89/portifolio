@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lucas Rangel</title>
   <meta name="description" content="Concebo ideias e soluções e as transformo em projetos que funcionam.">
+  <meta property="og:title" content="Lucas Rangel">
+  <meta property="og:description" content="Concebo ideias e soluções e as transformo em projetos que funcionam.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lucasrangel89.github.io/portifolio/">
+  <meta property="og:image" content="https://lucasrangel89.github.io/portifolio/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -14,311 +22,631 @@
     <div class="container topo-inner">
       <a class="topo-nome" href="#topo">Lucas Rangel</a>
       <ul class="topo-links">
-        <li class="topo-fio"><a href="#fio-titulo">O fio que liga tudo</a></li>
-        <li><a href="#destaques-titulo">Projetos</a></li>
-        <li><a href="#construcao-titulo">Em construção</a></li>
+        <li><a href="#mapa-titulo">Mapa</a></li>
+        <li><a href="#uso-titulo">Projetos</a></li>
+        <li><a href="#fila-titulo">Na fila</a></li>
         <li><a href="https://github.com/LucasRangel89">GitHub</a></li>
       </ul>
     </div>
   </nav>
 
-
-  <header id="topo" class="container cabecalho">
-    <h1>Lucas Rangel</h1>
-    <p class="apresentacao"><strong>Concebo ideias e soluções e as transformo em projetos que funcionam.</strong></p>
-    <p>Sou formado em Gestão de TI. Não sou programador nem desenvolvedor: o que eu crio são as ideias, os problemas que enxergo e o desenho das soluções. Para tirar cada projeto do papel, trabalho com <em>vibe coding</em> — dirijo agentes de código (ferramentas de inteligência artificial que escrevem o código) até a ideia virar uma ferramenta de verdade, que eu uso no meu dia a dia ou compartilho com quem precisa dela.</p>
-    <p>Isso significa que, em cada projeto abaixo, a parte que é minha é a mais importante para mim: perceber o problema, imaginar a solução, organizar o conteúdo, definir o que é qualidade e decidir quando está bom. O código é escrito com ajuda de IA; o rumo, o critério e a responsabilidade são meus.</p>
+  <header id="topo" class="container abertura">
+    <div class="texto-largo">
+      <h1>Lucas Rangel</h1>
+      <p class="apresentacao"><mark class="grifo">Concebo ideias e soluções e as transformo em projetos que funcionam.</mark></p>
+      <p>Sou formado em Gestão de TI. Não sou programador nem desenvolvedor: o que eu crio são as ideias, os problemas que enxergo e o desenho das soluções. Para tirar cada projeto do papel, trabalho com <em>vibe coding</em> — dirijo agentes de código (ferramentas de inteligência artificial que escrevem o código) até a ideia virar uma ferramenta de verdade, que eu uso no meu dia a dia ou compartilho com quem precisa dela.</p>
+      <p>Isso significa que, em cada projeto abaixo, a parte que é minha é a mais importante para mim: perceber o problema, imaginar a solução, organizar o conteúdo, definir o que é qualidade e decidir quando está bom. O código é escrito com ajuda de IA; o rumo, o critério e a responsabilidade são meus.</p>
+    </div>
   </header>
 
   <main id="conteudo" class="container" tabindex="-1">
 
-    <section aria-labelledby="fio-titulo">
-      <h2 id="fio-titulo">O fio que liga tudo</h2>
-      <p>Meus projetos nasceram em épocas e lugares diferentes, a partir dos meus interesses: livros, estudo, treino, imagem, narrativa, psicologia, espiritualidade. Olhando de fora, eles formam um conjunto com quatro gestos que se repetem:</p>
+    <section class="secao" aria-labelledby="fio-titulo">
+      <h2 id="fio-titulo" class="secao-titulo">O fio que liga tudo</h2>
+      <p class="texto-largo">Meus projetos nasceram em épocas e lugares diferentes, a partir dos meus interesses: livros, estudo, treino, imagem, narrativa, psicologia, espiritualidade. Olhando de fora, eles formam um conjunto com quatro gestos que se repetem:</p>
       <ul class="gestos">
-        <li><span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9M10 13h4"/></svg></span><strong>Preservar</strong> — guardar ideias, acervos e referências num lugar só, para não se perderem.</li>
-        <li><span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="m8 12.2 2.6 2.6L16.2 9.2"/></svg></span><strong>Organizar</strong> — catalogar, classificar e declarar a fonte de cada coisa.</li>
-        <li><span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M4 20 9 14l4 3.2L20 7"/><path d="M14.8 7H20v5.2"/></svg></span><strong>Estudar</strong> — transformar acervo em trilha de aprendizagem.</li>
-        <li><span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="m14.5 3.5 6 6L9.5 20.5H4v-5.5Z"/><path d="m13 7 4 4M4 20.5 6.8 17.7"/></svg></span><strong>Criar</strong> — pôr a teoria em prática: escrever histórias, montar imagens, analisar obras.</li>
+        <li><span class="casa casa--guardar" aria-hidden="true">P</span><span><strong>Preservar</strong> — guardar ideias, acervos e referências num lugar só, para não se perderem.</span></li>
+        <li><span class="casa casa--guardar" aria-hidden="true">O</span><span><strong>Organizar</strong> — catalogar, classificar e declarar a fonte de cada coisa.</span></li>
+        <li><span class="casa casa--usar" aria-hidden="true">E</span><span><strong>Estudar</strong> — transformar acervo em trilha de aprendizagem.</span></li>
+        <li><span class="casa casa--usar" aria-hidden="true">C</span><span><strong>Criar</strong> — pôr a teoria em prática: escrever histórias, montar imagens, analisar obras.</span></li>
       </ul>
-      <p>Muitos deles trabalham em pares de <strong>teoria e prática</strong>: um guarda o conhecimento, o outro coloca em uso. É esse desenho que você vai ver nos projetos abaixo.</p>
+      <p class="texto-largo">Muitos deles trabalham em pares de <strong>teoria e prática</strong>: um guarda o conhecimento, o outro coloca em uso. É esse desenho que você vai ver nos projetos abaixo.</p>
+
+      <h3 id="mapa-titulo" class="mapa-titulo">Mapa do acervo</h3>
+      <table class="mapa-tabela">
+        <caption class="sr-only">Classificação dos projetos pelos quatro gestos: preservar (P), organizar (O), estudar (E) e criar (C)</caption>
+        <thead>
+          <tr>
+            <th scope="col">Projeto</th>
+            <th scope="col" class="col-casa"><abbr title="Preservar">P</abbr></th>
+            <th scope="col" class="col-casa"><abbr title="Organizar">O</abbr></th>
+            <th scope="col" class="col-casa"><abbr title="Estudar">E</abbr></th>
+            <th scope="col" class="col-casa"><abbr title="Criar">C</abbr></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="mapa-grupo"><th colspan="5" scope="colgroup">Uso no dia a dia</th></tr>
+          <tr>
+            <th scope="row"><a href="#projeto-biblioteca">Biblioteca</a></th>
+            <td class="col-casa"><span class="casa casa--guardar" aria-hidden="true">P</span><span class="sr-only">Preservar</span></td>
+            <td class="col-casa"><span class="casa casa--guardar" aria-hidden="true">O</span><span class="sr-only">Organizar</span></td>
+            <td class="col-casa"><span class="casa casa--usar" aria-hidden="true">E</span><span class="sr-only">Estudar</span></td>
+            <td class="col-casa"><span class="casa" aria-hidden="true">C</span><span class="sr-only">—</span></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="#projeto-diario">Diário Berserker</a></th>
+            <td class="col-casa"><span class="casa casa--guardar" aria-hidden="true">P</span><span class="sr-only">Preservar</span></td>
+            <td class="col-casa"><span class="casa casa--guardar" aria-hidden="true">O</span><span class="sr-only">Organizar</span></td>
+            <td class="col-casa"><span class="casa casa--usar" aria-hidden="true">E</span><span class="sr-only">Estudar</span></td>
+            <td class="col-casa"><span class="casa" aria-hidden="true">C</span><span class="sr-only">—</span></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="#projeto-citacoes">Banco de Citações</a></th>
+            <td class="col-casa"><span class="casa casa--guardar" aria-hidden="true">P</span><span class="sr-only">Preservar</span></td>
+            <td class="col-casa"><span class="casa casa--guardar" aria-hidden="true">O</span><span class="sr-only">Organizar</span></td>
+            <td class="col-casa"><span class="casa casa--usar" aria-hidden="true">E</span><span class="sr-only">Estudar</span></td>
+            <td class="col-casa"><span class="casa casa--usar" aria-hidden="true">C</span><span class="sr-only">Criar</span></td>
+          </tr>
+
+          <tr class="mapa-grupo"><th colspan="5" scope="colgroup">Para criar</th></tr>
+          <tr>
+            <th scope="row"><a href="#projeto-enciclopedia-promptforge">Enciclopédia Visual</a></th>
+            <td class="col-casa"><span class="casa casa--guardar" aria-hidden="true">P</span><span class="sr-only">Preservar</span></td>
+            <td class="col-casa"><span class="casa casa--guardar" aria-hidden="true">O</span><span class="sr-only">Organizar</span></td>
+            <td class="col-casa"><span class="casa casa--usar" aria-hidden="true">E</span><span class="sr-only">Estudar</span></td>
+            <td class="col-casa"><span class="casa" aria-hidden="true">C</span><span class="sr-only">—</span></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="#projeto-enciclopedia-promptforge">PromptForge</a></th>
+            <td class="col-casa"><span class="casa" aria-hidden="true">P</span><span class="sr-only">—</span></td>
+            <td class="col-casa"><span class="casa" aria-hidden="true">O</span><span class="sr-only">—</span></td>
+            <td class="col-casa"><span class="casa" aria-hidden="true">E</span><span class="sr-only">—</span></td>
+            <td class="col-casa"><span class="casa casa--usar" aria-hidden="true">C</span><span class="sr-only">Criar</span></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="#projeto-escritor">Escritor Fantasma</a></th>
+            <td class="col-casa"><span class="casa casa--guardar" aria-hidden="true">P</span><span class="sr-only">Preservar</span></td>
+            <td class="col-casa"><span class="casa" aria-hidden="true">O</span><span class="sr-only">—</span></td>
+            <td class="col-casa"><span class="casa" aria-hidden="true">E</span><span class="sr-only">—</span></td>
+            <td class="col-casa"><span class="casa casa--usar" aria-hidden="true">C</span><span class="sr-only">Criar</span></td>
+          </tr>
+
+          <tr class="mapa-grupo"><th colspan="5" scope="colgroup">Feitos para os outros</th></tr>
+          <tr>
+            <th scope="row"><a href="#projeto-checklist">Checklist Revalida</a></th>
+            <td class="col-casa"><span class="casa" aria-hidden="true">P</span><span class="sr-only">—</span></td>
+            <td class="col-casa"><span class="casa casa--guardar" aria-hidden="true">O</span><span class="sr-only">Organizar</span></td>
+            <td class="col-casa"><span class="casa casa--usar" aria-hidden="true">E</span><span class="sr-only">Estudar</span></td>
+            <td class="col-casa"><span class="casa" aria-hidden="true">C</span><span class="sr-only">—</span></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="#projeto-forma">Forma</a></th>
+            <td class="col-casa"><span class="casa casa--guardar" aria-hidden="true">P</span><span class="sr-only">Preservar</span></td>
+            <td class="col-casa"><span class="casa casa--guardar" aria-hidden="true">O</span><span class="sr-only">Organizar</span></td>
+            <td class="col-casa"><span class="casa" aria-hidden="true">E</span><span class="sr-only">—</span></td>
+            <td class="col-casa"><span class="casa" aria-hidden="true">C</span><span class="sr-only">—</span></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="#projeto-personacraft">PersonaCraft</a></th>
+            <td class="col-casa"><span class="casa" aria-hidden="true">P</span><span class="sr-only">—</span></td>
+            <td class="col-casa"><span class="casa" aria-hidden="true">O</span><span class="sr-only">—</span></td>
+            <td class="col-casa"><span class="casa" aria-hidden="true">E</span><span class="sr-only">—</span></td>
+            <td class="col-casa"><span class="casa casa--usar" aria-hidden="true">C</span><span class="sr-only">Criar</span></td>
+          </tr>
+
+          <tr class="mapa-grupo"><th colspan="5" scope="colgroup">Na fila</th></tr>
+          <tr>
+            <th scope="row"><a href="#projeto-gnose-humanitas">Gnose e Humanitas</a></th>
+            <td class="col-casa"><span class="casa casa--guardar" aria-hidden="true">P</span><span class="sr-only">Preservar</span></td>
+            <td class="col-casa"><span class="casa casa--guardar" aria-hidden="true">O</span><span class="sr-only">Organizar</span></td>
+            <td class="col-casa"><span class="casa casa--usar" aria-hidden="true">E</span><span class="sr-only">Estudar</span></td>
+            <td class="col-casa"><span class="casa" aria-hidden="true">C</span><span class="sr-only">—</span></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="#projeto-trio">Fluxo, Anima e Oráculo</a></th>
+            <td class="col-casa"><span class="casa" aria-hidden="true">P</span><span class="sr-only">—</span></td>
+            <td class="col-casa"><span class="casa" aria-hidden="true">O</span><span class="sr-only">—</span></td>
+            <td class="col-casa"><span class="casa casa--usar" aria-hidden="true">E</span><span class="sr-only">Estudar</span></td>
+            <td class="col-casa"><span class="casa casa--usar" aria-hidden="true">C</span><span class="sr-only">Criar</span></td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
-    <section aria-labelledby="destaques-titulo">
-      <h2 id="destaques-titulo">Projetos em destaque</h2>
+    <!-- Grupo 1: Uso no dia a dia -->
+    <section class="secao" aria-labelledby="uso-titulo">
+      <h2 id="uso-titulo" class="secao-titulo">Uso no dia a dia</h2>
+      <div class="grupo-lista">
 
-      <article class="projeto">
-        <a class="capa-projeto" href="https://lucasrangel89.github.io/biblioteca/" aria-label="Abrir o projeto Biblioteca">
-          <img class="gif-projeto" loading="lazy" decoding="async" src="assets/animacoes/biblioteca.gif" alt="Fluxo da Biblioteca: busca pelo título 1984, abertura do cartão do livro e exibição do formato, da localização e das trilhas de leitura" width="720" height="450">
-          <img class="fallback-projeto" src="assets/projetos/biblioteca.jpg" alt="" aria-hidden="true" width="1200" height="750" loading="lazy" decoding="async">
-        </a>
-        <div class="projeto-topo"><span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M12 6c-1.5-1.6-3.8-2.2-7-2v13c3.2-.2 5.5.4 7 2 1.5-1.6 3.8-2.2 7-2V4c-3.2-.2-5.5.4-7 2Z"/><path d="M12 6v13"/></svg></span><h3>Biblioteca</h3></div>
-        <p class="frase">Um catálogo vivo da minha biblioteca — a estante física e milhares de livros digitais — com trilhas de leitura.</p>
-        <dl>
-          <div>
-            <dt>Para quem foi feito</dt>
-            <dd>para mim, que tenho muitos livros digitais e uma estante física, e estava com dificuldade de organizar e catalogar tudo.</dd>
+        <article id="projeto-biblioteca" class="projeto projeto--grande">
+          <div class="projeto-texto">
+            <div class="projeto-meta">
+              <span class="marca" role="img" aria-label="Gestos: preservar, organizar e estudar">
+                <span class="casa casa--guardar" aria-hidden="true">P</span>
+                <span class="casa casa--guardar" aria-hidden="true">O</span>
+                <span class="casa casa--usar" aria-hidden="true">E</span>
+                <span class="casa" aria-hidden="true">C</span>
+              </span>
+              <span class="estado">em uso</span>
+            </div>
+            <h3>Biblioteca</h3>
+            <p class="frase">Um catálogo vivo da minha biblioteca — a estante física e milhares de livros digitais — com trilhas de leitura.</p>
+            <ul class="acoes">
+              <li><a class="btn-principal" href="https://lucasrangel89.github.io/biblioteca/" aria-label="Ver o projeto Biblioteca">Ver o projeto</a></li>
+              <li><a class="btn-secundario" href="https://github.com/LucasRangel89/biblioteca" aria-label="Código da Biblioteca">Código</a></li>
+            </ul>
           </div>
-          <div>
-            <dt>O problema que resolve</dt>
-            <dd>saber o que eu tenho, onde está e, principalmente, o que ler em seguida. As trilhas de leitura — recomendações por ordem, prioridade e momento — são, para mim, a melhor ideia do projeto.</dd>
+          <div class="projeto-midia">
+            <figure class="projeto-imagem">
+              <img src="assets/projetos/biblioteca.jpg" alt="Tela da Biblioteca com o cartão de um livro e suas trilhas de leitura" width="1200" height="750" loading="lazy" decoding="async">
+            </figure>
+            <details class="detalhe detalhe-gif">
+              <summary>Ver funcionando</summary>
+              <img src="assets/animacoes/biblioteca.gif" alt="Fluxo da Biblioteca: busca pelo título 1984, abertura do cartão do livro e exibição do formato, da localização e das trilhas de leitura" width="720" height="450" loading="lazy" decoding="async">
+            </details>
           </div>
-          <div>
-            <dt>Estado atual</dt>
-            <dd>é o meu projeto mais pronto e completo. O painel reúne 2.654 livros e 82 trilhas (de livros, de quadrinhos e mistas). O próximo passo que quero desenvolver é recomendar leitura pelo momento: pelo humor, pelo interesse da vez ou a partir de um filme ou série que vi.</dd>
-          </div>
-        </dl>
-        <ul class="links">
-          <li><a href="https://lucasrangel89.github.io/biblioteca/" aria-label="Ver o projeto Biblioteca">Ver o projeto</a></li>
-          <li><a href="https://github.com/LucasRangel89/biblioteca" aria-label="Código da Biblioteca">Código</a></li>
-        </ul>
-      </article>
+          <details class="detalhe detalhe-texto">
+            <summary>Ler mais</summary>
+            <dl>
+              <div>
+                <dt>Para quem foi feito</dt>
+                <dd>para mim, que tenho muitos livros digitais e uma estante física, e estava com dificuldade de organizar e catalogar tudo.</dd>
+              </div>
+              <div>
+                <dt>O problema que resolve</dt>
+                <dd>saber o que eu tenho, onde está e, principalmente, o que ler em seguida. As trilhas de leitura — recomendações por ordem, prioridade e momento — são, para mim, a melhor ideia do projeto.</dd>
+              </div>
+              <div>
+                <dt>Estado atual</dt>
+                <dd>é o meu projeto mais pronto e completo. O painel reúne 2.654 livros e 82 trilhas (de livros, de quadrinhos e mistas). O próximo passo que quero desenvolver é recomendar leitura pelo momento: pelo humor, pelo interesse da vez ou a partir de um filme ou série que vi.</dd>
+              </div>
+            </dl>
+          </details>
+        </article>
 
-      <article class="projeto">
-        <a class="capa-projeto" href="https://lucasrangel89.github.io/diario/" aria-label="Abrir o projeto Diário Berserker">
-          <img class="gif-projeto" loading="lazy" decoding="async" src="assets/animacoes/diario-berserker.gif" alt="Fluxo do Diário Berserker com treino de exemplo fictício: formulário preenchido com supino reto de 20 kg, aviso de registro com volume calculado e linha do exemplo no histórico" width="720" height="450">
-          <img class="fallback-projeto" src="assets/projetos/diario-1-registro.jpg" alt="" aria-hidden="true" width="800" height="500" loading="lazy" decoding="async">
-        </a>
-        <div class="projeto-topo"><span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M7 8v8M4 10v4M17 8v8M20 10v4M7 12h10"/></svg></span><h3>Diário Berserker</h3></div>
-        <p class="frase">Meu caderno de treino completo: registro de cargas, plano de treino, histórico e relatórios de evolução.</p>
-        <dl>
-          <div>
-            <dt>Para quem foi feito</dt>
-            <dd>para mim. Nasceu porque eu precisava de um registro de treino (um <em>logbook</em>) para progredir cargas e melhorar os exercícios.</dd>
+        <article id="projeto-diario" class="projeto projeto--grande">
+          <div class="projeto-texto">
+            <div class="projeto-meta">
+              <span class="marca" role="img" aria-label="Gestos: preservar, organizar e estudar">
+                <span class="casa casa--guardar" aria-hidden="true">P</span>
+                <span class="casa casa--guardar" aria-hidden="true">O</span>
+                <span class="casa casa--usar" aria-hidden="true">E</span>
+                <span class="casa" aria-hidden="true">C</span>
+              </span>
+              <span class="estado">em uso</span>
+            </div>
+            <h3>Diário Berserker</h3>
+            <p class="frase">Meu caderno de treino completo: registro de cargas, plano de treino, histórico e relatórios de evolução.</p>
+            <ul class="acoes">
+              <li><a class="btn-principal" href="https://lucasrangel89.github.io/diario/" aria-label="Ver o projeto Diário Berserker">Ver o projeto</a></li>
+              <li><a class="btn-secundario" href="https://github.com/LucasRangel89/diario" aria-label="Código do Diário Berserker">Código</a></li>
+            </ul>
+            <p class="link-irmao">Versão para emprestar: <a href="#projeto-forma">Forma</a></p>
           </div>
-          <div>
-            <dt>O problema que resolve</dt>
-            <dd>acompanhar o treino com dados de verdade — o que foi feito, quanto evoluiu, o que ajustar. Ele registra muitas informações, quase como um treinador ao lado, com retornos e relatórios.</dd>
+          <div class="projeto-midia">
+            <figure class="projeto-imagem">
+              <img src="assets/projetos/diario-1-registro.jpg" alt="Formulário de registro de treino no Diário Berserker" width="800" height="500" loading="lazy" decoding="async">
+            </figure>
+            <details class="detalhe detalhe-gif">
+              <summary>Ver funcionando</summary>
+              <img src="assets/animacoes/diario-berserker.gif" alt="Fluxo do Diário Berserker com treino de exemplo fictício: formulário preenchido com supino reto de 20 kg, aviso de registro com volume calculado e linha do exemplo no histórico" width="720" height="450" loading="lazy" decoding="async">
+            </details>
           </div>
-          <div>
-            <dt>Estado atual</dt>
-            <dd>em uso pessoal, é junto com a Biblioteca um dos meus dois projetos mais importantes. Sendo honesto: por registrar tanto, a tela ficou cheia e ele vem ficando um pouco lento para carregar com o crescimento do histórico — está na minha lista investigar e aliviar isso sem perder nenhum registro.</dd>
-          </div>
-        </dl>
-        <ul class="links">
-          <li><a href="https://lucasrangel89.github.io/diario/" aria-label="Ver o projeto Diário Berserker">Ver o projeto</a></li>
-          <li><a href="https://github.com/LucasRangel89/diario" aria-label="Código do Diário Berserker">Código</a></li>
-        </ul>
-      </article>
+          <details class="detalhe detalhe-texto">
+            <summary>Ler mais</summary>
+            <dl>
+              <div>
+                <dt>Para quem foi feito</dt>
+                <dd>para mim. Nasceu porque eu precisava de um registro de treino (um <em>logbook</em>) para progredir cargas e melhorar os exercícios.</dd>
+              </div>
+              <div>
+                <dt>O problema que resolve</dt>
+                <dd>acompanhar o treino com dados de verdade — o que foi feito, quanto evoluiu, o que ajustar. Ele registra muitas informações, quase como um treinador ao lado, com retornos e relatórios.</dd>
+              </div>
+              <div>
+                <dt>Estado atual</dt>
+                <dd>em uso pessoal, é junto com a Biblioteca um dos meus dois projetos mais importantes. Sendo honesto: por registrar tanto, a tela ficou cheia e ele vem ficando um pouco lento para carregar com o crescimento do histórico — está na minha lista investigar e aliviar isso sem perder nenhum registro.</dd>
+              </div>
+            </dl>
+          </details>
+        </article>
 
-      <article class="projeto">
-        <a class="capa-projeto" href="https://lucasrangel89.github.io/citacoes/" aria-label="Abrir o projeto Banco de Citações">
-          <img class="gif-projeto" loading="lazy" decoding="async" src="assets/animacoes/banco-de-citacoes.gif" alt="Fluxo do Banco de Citações: busca por Freire filtrando as citações, abertura da interpretação de uma citação com fonte declarada e tabela com autor, fonte e marcação literal" width="720" height="450">
-          <img class="fallback-projeto" src="assets/projetos/banco-de-citacoes.jpg" alt="" aria-hidden="true" width="1200" height="750" loading="lazy" decoding="async">
-        </a>
-        <div class="projeto-topo"><span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M5 5h5v6c0 3.2-1.6 5.4-4.2 6.4"/><path d="M14 5h5v6c0 3.2-1.6 5.4-4.2 6.4"/></svg></span><h3>Banco de Citações</h3></div>
-        <p class="frase">Um banco de citações comentadas e verificadas, com treino de redação — feito para a minha preparação para concursos.</p>
-        <dl>
-          <div>
-            <dt>Para quem foi feito</dt>
-            <dd>para mim, que estudo para concursos e preciso lembrar de repertório na hora da prova.</dd>
+        <article id="projeto-citacoes" class="projeto projeto--grande">
+          <div class="projeto-texto">
+            <div class="projeto-meta">
+              <span class="marca" role="img" aria-label="Gestos: preservar, organizar, estudar e criar">
+                <span class="casa casa--guardar" aria-hidden="true">P</span>
+                <span class="casa casa--guardar" aria-hidden="true">O</span>
+                <span class="casa casa--usar" aria-hidden="true">E</span>
+                <span class="casa casa--usar" aria-hidden="true">C</span>
+              </span>
+              <span class="estado">em uso</span>
+            </div>
+            <h3>Banco de Citações</h3>
+            <p class="frase">Um banco de citações comentadas e verificadas, com treino de redação — feito para a minha preparação para concursos.</p>
+            <ul class="acoes">
+              <li><a class="btn-principal" href="https://lucasrangel89.github.io/citacoes/" aria-label="Ver o projeto Banco de Citações">Ver o projeto</a></li>
+              <li><a class="btn-secundario" href="https://github.com/LucasRangel89/citacoes" aria-label="Código do Banco de Citações">Código</a></li>
+            </ul>
           </div>
-          <div>
-            <dt>O problema que resolve</dt>
-            <dd>ter citações confiáveis, com fonte declarada, organizadas por tema, e um ambiente para construir, desenvolver e analisar redações. Começou como um banco de citações e cresceu até virar minha ferramenta principal de treino de escrita.</dd>
+          <div class="projeto-midia">
+            <figure class="projeto-imagem">
+              <img src="assets/projetos/banco-de-citacoes.jpg" alt="Cartão de citação no Banco de Citações com autor, fonte e marcação literal" width="1200" height="750" loading="lazy" decoding="async">
+            </figure>
+            <details class="detalhe detalhe-gif">
+              <summary>Ver funcionando</summary>
+              <img src="assets/animacoes/banco-de-citacoes.gif" alt="Fluxo do Banco de Citações: busca por Freire filtrando as citações, abertura da interpretação de uma citação com fonte declarada e tabela com autor, fonte e marcação literal" width="720" height="450" loading="lazy" decoding="async">
+            </details>
           </div>
-          <div>
-            <dt>Estado atual</dt>
-            <dd>em uso ativo na minha preparação atual, com um recorte de 51 citações selecionadas para a prova que estou estudando. São 333 citações no total, cada uma marcada como literal, paráfrase ou alusão, com o nível de confiança da fonte — nada se disfarça do que não é.</dd>
-          </div>
-        </dl>
-        <ul class="links">
-          <li><a href="https://lucasrangel89.github.io/citacoes/" aria-label="Ver o projeto Banco de Citações">Ver o projeto</a></li>
-          <li><a href="https://github.com/LucasRangel89/citacoes" aria-label="Código do Banco de Citações">Código</a></li>
-        </ul>
-      </article>
+          <details class="detalhe detalhe-texto">
+            <summary>Ler mais</summary>
+            <dl>
+              <div>
+                <dt>Para quem foi feito</dt>
+                <dd>para mim, que estudo para concursos e preciso lembrar de repertório na hora da prova.</dd>
+              </div>
+              <div>
+                <dt>O problema que resolve</dt>
+                <dd>ter citações confiáveis, com fonte declarada, organizadas por tema, e um ambiente para construir, desenvolver e analisar redações. Começou como um banco de citações e cresceu até virar minha ferramenta principal de treino de escrita.</dd>
+              </div>
+              <div>
+                <dt>Estado atual</dt>
+                <dd>em uso ativo na minha preparação atual, com um recorte de 51 citações selecionadas para a prova que estou estudando. São 333 citações no total, cada uma marcada como literal, paráfrase ou alusão, com o nível de confiança da fonte — nada se disfarça do que não é.</dd>
+              </div>
+            </dl>
+          </details>
+        </article>
 
-      <article class="projeto">
-        <a class="capa-projeto" href="https://lucasrangel89.github.io/checklist/" aria-label="Abrir o projeto Checklist — Revalida Tracker">
-          <img src="assets/projetos/checklist.jpg" alt="Tela dos Esqueletos em Branco do Checklist — Revalida Tracker, com a lista das sete especialidades e as caixas de verificação do esqueleto universal de abertura e fechamento da estação" width="1200" height="750" loading="lazy" decoding="async">
-        </a>
-        <div class="projeto-topo"><span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><rect x="6" y="4.5" width="12" height="17" rx="2"/><path d="M9 5.5a3 3 0 0 1 6 0"/><path d="m9.2 14.5 2 2 4-4.2"/></svg></span><h3>Checklist — Revalida Tracker</h3></div>
-        <p class="frase">Uma ferramenta de treino para a prova prática do Revalida, feita para amigos que estão se preparando para ela.</p>
-        <dl>
-          <div>
-            <dt>Para quem foi feito</dt>
-            <dd>para amigos que estudam para o Revalida (a prova que revalida diplomas de medicina obtidos no exterior). Eles me passaram as informações e os esqueletos de estudo; eu transformei isso numa ferramenta.</dd>
-          </div>
-          <div>
-            <dt>O problema que resolve</dt>
-            <dd>praticar as estações da prova prática com cronômetro, conferir o padrão esperado de cada procedimento e acompanhar os erros que mais se repetem — inclusive sem internet, no celular.</dd>
-          </div>
-          <div>
-            <dt>Estado atual</dt>
-            <dd>pronto e preservado como vitrine. Eu não uso no meu dia a dia — ele foi feito para outras pessoas, e é justamente por isso que ele está aqui: é um problema real de alguém que virou ferramenta pelas minhas mãos.</dd>
-          </div>
-        </dl>
-        <ul class="links">
-          <li><a href="https://lucasrangel89.github.io/checklist/" aria-label="Ver o projeto Checklist — Revalida Tracker">Ver o projeto</a></li>
-          <li><a href="https://github.com/LucasRangel89/checklist" aria-label="Código do Checklist — Revalida Tracker">Código</a></li>
-        </ul>
-      </article>
-
-      <article class="projeto">
-        <a class="capa-projeto" href="https://lucasrangel89.github.io/personacraft/" aria-label="Abrir o projeto PersonaCraft">
-          <img src="assets/projetos/personacraft.jpg" alt="Tela inicial vazia do PersonaCraft, com contadores zerados de personas criadas e entrevistas realizadas, e o campo de chave de acesso sem preenchimento" width="1200" height="750" loading="lazy" decoding="async">
-        </a>
-        <div class="projeto-topo"><span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19.5c.8-3.2 2.8-4.8 5.5-4.8s4.7 1.6 5.5 4.8"/><circle cx="17" cy="9" r="2.4"/><path d="M16.2 14.8c2.2.3 3.7 1.7 4.3 4.2"/></svg></span><h3>PersonaCraft</h3></div>
-        <p class="frase">Um laboratório para gerar pessoas fictícias e simular pesquisas — para gerar ideias, não para substituir gente de verdade.</p>
-        <dl>
-          <div>
-            <dt>Para quem foi feito</dt>
-            <dd>nasceu quando eu fazia um curso de design de experiência do usuário (UX) e percebi uma dor: nem sempre dá para entrevistar usuários reais no começo de uma ideia.</dd>
-          </div>
-          <div>
-            <dt>O problema que resolve</dt>
-            <dd>"resolver", entre aspas. É mais um brinquedo sério do que uma solução: ele gera perfis fictícios e entrevistas simuladas para levantar hipóteses e preencher lacunas de imaginação. O próprio projeto avisa, com todas as letras, que dado inventado gera hipótese — nunca substitui usuário real.</dd>
-          </div>
-          <div>
-            <dt>Estado atual</dt>
-            <dd>pronto como vitrine e laboratório de ideias. Não uso no dia a dia, e ele não precisa de um uso forçado para justificar existir: mostra como eu penso sobre os limites de uma ferramenta de IA.</dd>
-          </div>
-        </dl>
-        <ul class="links">
-          <li>
-            <a href="https://lucasrangel89.github.io/personacraft/" aria-label="Ver o projeto PersonaCraft">Ver o projeto</a>
-            <span class="nota">para funcionar, ele pede que a pessoa use a própria chave de acesso a um serviço de IA.</span>
-          </li>
-          <li><a href="https://github.com/LucasRangel89/personacraft" aria-label="Código do PersonaCraft">Código</a></li>
-        </ul>
-      </article>
-
-      <article class="projeto">
-        <div class="capa-dupla">
-          <a href="https://lucasrangel89.github.io/Enciclopedia-Visual/" aria-label="Abrir a Enciclopédia Visual"><img src="assets/projetos/enciclopedia-visual.jpg" alt="Parte superior da tela inicial da Enciclopédia Visual, com o explorador de áreas do conhecimento à esquerda e a explicação de como usar o atlas no centro" width="1200" height="750" loading="lazy" decoding="async"></a>
-          <a href="https://lucasrangel89.github.io/PromptForge/" aria-label="Abrir o PromptForge"><img class="gif-projeto" loading="lazy" decoding="async" src="assets/animacoes/promptforge.gif" alt="Fluxo do PromptForge: criação de um prompt novo, escrita da ideia fictícia da bibliotecária submarina e avanço para a etapa de cena, com o prompt final sendo montado ao lado" width="720" height="225">
-          <img class="fallback-projeto" src="assets/projetos/promptforge.jpg" alt="" aria-hidden="true" width="1200" height="750" loading="lazy" decoding="async"></a>
-        </div>
-        <div class="projeto-topo"><span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="1.6"/><path d="m4 17.5 5-4.5 3 2.5 4-3.5 4 4"/></svg></span><h3>Enciclopédia Visual + PromptForge</h3></div>
-        <p class="frase">Um par de teoria e prática: um guarda o conhecimento sobre imagem; o outro transforma esse conhecimento em comandos para geradores de imagem.</p>
-        <dl>
-          <div>
-            <dt>Para quem foi feito</dt>
-            <dd>para mim. Quando surgiram os geradores de imagem por IA, fiquei fascinado e quis entender de verdade: direção de imagem, fotografia, enquadramento, iluminação — o que uma cena quer passar para quem assiste.</dd>
-          </div>
-          <div>
-            <dt>O problema que resolve</dt>
-            <dd>meus comandos para geradores de imagem eram genéricos e vagos. A Enciclopédia Visual compila as técnicas e variações da linguagem visual (a teoria); o PromptForge monta comandos específicos a partir disso (a prática), com um acervo de 1.308 referências pesquisáveis, sem custo e sem precisar de conta em serviço nenhum.</dd>
-          </div>
-          <div>
-            <dt>Estado atual</dt>
-            <dd>os dois funcionam e conversam entre si; o próximo passo, que considero crucial, é ligar os dois de verdade — escolher uma técnica na enciclopédia e ela já entrar montada no comando, com o porquê junto. Sendo honesto: a enciclopédia ainda é um acervo em construção, com muitas notas em rascunho.</dd>
-          </div>
-        </dl>
-        <ul class="links">
-          <li><a href="https://lucasrangel89.github.io/Enciclopedia-Visual/">Ver a Enciclopédia Visual</a></li>
-          <li><a href="https://lucasrangel89.github.io/PromptForge/">Ver o PromptForge</a></li>
-          <li><a href="https://github.com/LucasRangel89/Enciclopedia-Visual">Código da Enciclopédia Visual</a></li>
-          <li><a href="https://github.com/LucasRangel89/PromptForge">Código do PromptForge</a></li>
-        </ul>
-      </article>
-
-      <article class="projeto">
-        <a class="capa-projeto" href="https://lucasrangel89.github.io/EscritorFantasma/" aria-label="Abrir o projeto Escritor Fantasma">
-          <img src="assets/projetos/escritor-fantasma.jpg" alt="Tela inicial do Escritor Fantasma (Narrativa.LAB) no passo 1, com campos vazios para gênero, formato e ideia central da história, ao lado do painel do prompt pronto para copiar" width="1200" height="750" loading="lazy" decoding="async">
-        </a>
-        <div class="projeto-topo"><span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20 3.5c-6.5.3-11.5 4.3-13 10.5L3.5 17.5"/><path d="M20 3.5c.6 7.5-3.2 12.8-9.5 14"/><path d="M6.8 14.2c3.2-1.2 6.2-3.4 8.2-6.7"/></svg></span><h3>Escritor Fantasma</h3></div>
-        <p class="frase">Um estúdio de escrita que transforma o que estudei sobre narrativa em estrutura para criar histórias.</p>
-        <dl>
-          <div>
-            <dt>Para quem foi feito</dt>
-            <dd>para mim — tanto para as minhas criações literárias quanto para montar historinhas para o meu filho e outras crianças.</dd>
-          </div>
-          <div>
-            <dt>O problema que resolve</dt>
-            <dd>eu estudei narrativas e <em>storytelling</em> (o jeito de contar histórias), juntei esse conhecimento e quis um lugar para botar a teoria em prática: usar os modelos e técnicas compilados para criar histórias atraentes, interessantes e curiosas, com estrutura.</dd>
-          </div>
-          <div>
-            <dt>Estado atual</dt>
-            <dd>funciona e guarda um acervo grande de teoria narrativa. Sendo honesto: pelo uso que fiz, acho que ele ainda não entrega toda a teoria nos comandos que monta nem nas respostas — a conexão entre o fundamento e a ferramenta pode ficar mais forte, e isso está na minha lista de análises.</dd>
-          </div>
-        </dl>
-        <ul class="links">
-          <li><a href="https://lucasrangel89.github.io/EscritorFantasma/" aria-label="Ver o projeto Escritor Fantasma">Ver o projeto</a></li>
-          <li><a href="https://github.com/LucasRangel89/EscritorFantasma" aria-label="Código do Escritor Fantasma">Código</a></li>
-        </ul>
-      </article>
-
-      <article class="projeto">
-        <a class="capa-projeto" href="https://lucasrangel89.github.io/Forma/" aria-label="Abrir o projeto Forma">
-          <img src="assets/projetos/forma.jpg" alt="Tela inicial do Forma com indicadores de treino identificados na própria tela como dados de exemplo fictícios, como séries, prontidão e tempo de treino" width="1200" height="750" loading="lazy" decoding="async">
-        </a>
-        <div class="projeto-topo"><span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M12 21v-7.5"/><path d="M12 13.5c0-3.8 2.6-6.3 7.5-6.3 0 4.8-2.6 7.5-7.5 6.3Z"/><path d="M12 13.5c0-3.8-2.6-6.3-7.5-6.3 0 4.8 2.6 7.5 7.5 6.3Z"/></svg></span><h3>Forma</h3></div>
-        <p class="frase">Um caderno de treino limpo e simples, feito para emprestar.</p>
-        <dl>
-          <div>
-            <dt>Para quem foi feito</dt>
-            <dd>para conhecidos e amigos que querem um registro simples para manter os treinos anotados.</dd>
-          </div>
-          <div>
-            <dt>O problema que resolve</dt>
-            <dd>o Diário Berserker é completo, mas cheio de informações. O Forma é o contrário: visual enxuto, direto ao ponto, fácil de outra pessoa entender sem eu estar do lado explicando.</dd>
-          </div>
-          <div>
-            <dt>Estado atual</dt>
-            <dd>pronto para compartilhar. Ele é pouco usado por mim justamente porque nunca foi feito para mim — o uso é dos outros. Diário e Forma não são duplicação: são dois públicos, o pessoal completo e o limpo compartilhável.</dd>
-          </div>
-        </dl>
-        <ul class="links">
-          <li><a href="https://lucasrangel89.github.io/Forma/" aria-label="Ver o projeto Forma">Ver o projeto</a></li>
-          <li><a href="https://github.com/LucasRangel89/Forma" aria-label="Código do Forma">Código</a></li>
-        </ul>
-      </article>
+      </div>
     </section>
 
-    <section aria-labelledby="construcao-titulo">
-      <h2 id="construcao-titulo">Em construção</h2>
+    <!-- Grupo 2: Para criar -->
+    <section class="secao" aria-labelledby="criar-titulo">
+      <h2 id="criar-titulo" class="secao-titulo">Para criar</h2>
+      <div class="grupo-lista">
+
+        <article id="projeto-enciclopedia-promptforge" class="projeto">
+          <div class="projeto-meta">
+            <span class="estado">funcionando</span>
+          </div>
+          <h3>Enciclopédia Visual + PromptForge</h3>
+          <p class="frase">Um par de teoria e prática: um guarda o conhecimento sobre imagem; o outro transforma esse conhecimento em comandos para geradores de imagem.</p>
+
+          <div class="dupla-grade">
+            <div class="dupla-metade">
+              <p class="dupla-rotulo">Teoria: guarda</p>
+              <span class="marca" role="img" aria-label="Gestos da Enciclopédia Visual: preservar, organizar e estudar">
+                <span class="casa casa--guardar" aria-hidden="true">P</span>
+                <span class="casa casa--guardar" aria-hidden="true">O</span>
+                <span class="casa casa--usar" aria-hidden="true">E</span>
+                <span class="casa" aria-hidden="true">C</span>
+              </span>
+              <figure class="projeto-imagem">
+                <img src="assets/projetos/enciclopedia-visual.jpg" alt="Parte superior da tela inicial da Enciclopédia Visual, com o explorador de áreas do conhecimento à esquerda e a explicação de como usar o atlas no centro" width="1200" height="750" loading="lazy" decoding="async">
+              </figure>
+              <ul class="acoes">
+                <li><a class="btn-principal" href="https://lucasrangel89.github.io/Enciclopedia-Visual/" aria-label="Ver a Enciclopédia Visual">Ver a Enciclopédia Visual</a></li>
+                <li><a class="btn-secundario" href="https://github.com/LucasRangel89/Enciclopedia-Visual" aria-label="Código da Enciclopédia Visual">Código</a></li>
+              </ul>
+            </div>
+
+            <div class="dupla-metade dupla-metade--pratica">
+              <p class="dupla-rotulo">Prática: usa</p>
+              <span class="marca" role="img" aria-label="Gestos do PromptForge: criar">
+                <span class="casa" aria-hidden="true">P</span>
+                <span class="casa" aria-hidden="true">O</span>
+                <span class="casa" aria-hidden="true">E</span>
+                <span class="casa casa--usar" aria-hidden="true">C</span>
+              </span>
+              <figure class="projeto-imagem">
+                <img src="assets/projetos/promptforge.jpg" alt="Tela do PromptForge com o comando sendo montado" width="1200" height="750" loading="lazy" decoding="async">
+              </figure>
+              <details class="detalhe detalhe-gif">
+                <summary>Ver funcionando</summary>
+                <img src="assets/animacoes/promptforge.gif" alt="Fluxo do PromptForge: criação de um prompt novo, escrita da ideia fictícia da bibliotecária submarina e avanço para a etapa de cena, com o prompt final sendo montado ao lado" width="720" height="225" loading="lazy" decoding="async">
+              </details>
+              <ul class="acoes">
+                <li><a class="btn-principal" href="https://lucasrangel89.github.io/PromptForge/" aria-label="Ver o PromptForge">Ver o PromptForge</a></li>
+                <li><a class="btn-secundario" href="https://github.com/LucasRangel89/PromptForge" aria-label="Código do PromptForge">Código</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <details class="detalhe">
+            <summary>Ler mais</summary>
+            <dl>
+              <div>
+                <dt>Para quem foi feito</dt>
+                <dd>para mim. Quando surgiram os geradores de imagem por IA, fiquei fascinado e quis entender de verdade: direção de imagem, fotografia, enquadramento, iluminação — o que uma cena quer passar para quem assiste.</dd>
+              </div>
+              <div>
+                <dt>O problema que resolve</dt>
+                <dd>meus comandos para geradores de imagem eram genéricos e vagos. A Enciclopédia Visual compila as técnicas e variações da linguagem visual (a teoria); o PromptForge monta comandos específicos a partir disso (a prática), com um acervo de 1.308 referências pesquisáveis, sem custo e sem precisar de conta em serviço nenhum.</dd>
+              </div>
+              <div>
+                <dt>Estado atual</dt>
+                <dd>os dois funcionam e conversam entre si; o próximo passo, que considero crucial, é ligar os dois de verdade — escolher uma técnica na enciclopédia e ela já entrar montada no comando, com o porquê junto. Sendo honesto: a enciclopédia ainda é um acervo em construção, com muitas notas em rascunho.</dd>
+              </div>
+            </dl>
+          </details>
+        </article>
+
+        <article id="projeto-escritor" class="projeto projeto--grande">
+          <div class="projeto-texto">
+            <div class="projeto-meta">
+              <span class="marca" role="img" aria-label="Gestos: preservar e criar">
+                <span class="casa casa--guardar" aria-hidden="true">P</span>
+                <span class="casa" aria-hidden="true">O</span>
+                <span class="casa" aria-hidden="true">E</span>
+                <span class="casa casa--usar" aria-hidden="true">C</span>
+              </span>
+              <span class="estado">funcionando</span>
+            </div>
+            <h3>Escritor Fantasma</h3>
+            <p class="frase">Um estúdio de escrita que transforma o que estudei sobre narrativa em estrutura para criar histórias.</p>
+            <ul class="acoes">
+              <li><a class="btn-principal" href="https://lucasrangel89.github.io/EscritorFantasma/" aria-label="Ver o projeto Escritor Fantasma">Ver o projeto</a></li>
+              <li><a class="btn-secundario" href="https://github.com/LucasRangel89/EscritorFantasma" aria-label="Código do Escritor Fantasma">Código</a></li>
+            </ul>
+          </div>
+          <div class="projeto-midia">
+            <figure class="projeto-imagem">
+              <img src="assets/projetos/escritor-fantasma.jpg" alt="Tela inicial do Escritor Fantasma (Narrativa.LAB) no passo 1, com campos vazios para gênero, formato e ideia central da história, ao lado do painel do prompt pronto para copiar" width="1200" height="750" loading="lazy" decoding="async">
+            </figure>
+          </div>
+          <details class="detalhe detalhe-texto">
+            <summary>Ler mais</summary>
+            <dl>
+              <div>
+                <dt>Para quem foi feito</dt>
+                <dd>para mim — tanto para as minhas criações literárias quanto para montar historinhas para o meu filho e outras crianças.</dd>
+              </div>
+              <div>
+                <dt>O problema que resolve</dt>
+                <dd>eu estudei narrativas e <em>storytelling</em> (o jeito de contar histórias), juntei esse conhecimento e quis um lugar para botar a teoria em prática: usar os modelos e técnicas compilados para criar histórias atraentes, interessantes e curiosas, com estrutura.</dd>
+              </div>
+              <div>
+                <dt>Estado atual</dt>
+                <dd>funciona e guarda um acervo grande de teoria narrativa. Sendo honesto: pelo uso que fiz, acho que ele ainda não entrega toda a teoria nos comandos que monta nem nas respostas — a conexão entre o fundamento e a ferramenta pode ficar mais forte, e isso está na minha lista de análises.</dd>
+              </div>
+            </dl>
+          </details>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Grupo 3: Feitos para os outros -->
+    <section class="secao" aria-labelledby="outros-titulo">
+      <h2 id="outros-titulo" class="secao-titulo">Feitos para os outros</h2>
+      <div class="grupo-lista grupo-compacto">
+
+        <article id="projeto-checklist" class="projeto projeto--compacto">
+          <div class="projeto-meta">
+            <span class="marca" role="img" aria-label="Gestos: organizar e estudar">
+              <span class="casa" aria-hidden="true">P</span>
+              <span class="casa casa--guardar" aria-hidden="true">O</span>
+              <span class="casa casa--usar" aria-hidden="true">E</span>
+              <span class="casa" aria-hidden="true">C</span>
+            </span>
+            <span class="estado">vitrine</span>
+          </div>
+          <div class="projeto-topo-compacto">
+            <h3>Checklist — Revalida Tracker</h3>
+            <figure class="projeto-imagem">
+              <img src="assets/projetos/checklist.jpg" alt="Tela dos Esqueletos em Branco do Checklist — Revalida Tracker, com a lista das sete especialidades e as caixas de verificação do esqueleto universal de abertura e fechamento da estação" width="1200" height="750" loading="lazy" decoding="async">
+            </figure>
+          </div>
+          <p class="frase">Uma ferramenta de treino para a prova prática do Revalida, feita para amigos que estão se preparando para ela.</p>
+          <ul class="acoes">
+            <li><a class="btn-principal" href="https://lucasrangel89.github.io/checklist/" aria-label="Ver o projeto Checklist — Revalida Tracker">Ver o projeto</a></li>
+            <li><a class="btn-secundario" href="https://github.com/LucasRangel89/checklist" aria-label="Código do Checklist — Revalida Tracker">Código</a></li>
+          </ul>
+          <details class="detalhe">
+            <summary>Ler mais</summary>
+            <dl>
+              <div>
+                <dt>Para quem foi feito</dt>
+                <dd>para amigos que estudam para o Revalida (a prova que revalida diplomas de medicina obtidos no exterior). Eles me passaram as informações e os esqueletos de estudo; eu transformei isso numa ferramenta.</dd>
+              </div>
+              <div>
+                <dt>O problema que resolve</dt>
+                <dd>praticar as estações da prova prática com cronômetro, conferir o padrão esperado de cada procedimento e acompanhar os erros que mais se repetem — inclusive sem internet, no celular.</dd>
+              </div>
+              <div>
+                <dt>Estado atual</dt>
+                <dd>pronto e preservado como vitrine. Eu não uso no meu dia a dia — ele foi feito para outras pessoas, e é justamente por isso que ele está aqui: é um problema real de alguém que virou ferramenta pelas minhas mãos.</dd>
+              </div>
+            </dl>
+          </details>
+        </article>
+
+        <article id="projeto-forma" class="projeto projeto--compacto">
+          <div class="projeto-meta">
+            <span class="marca" role="img" aria-label="Gestos: preservar e organizar">
+              <span class="casa casa--guardar" aria-hidden="true">P</span>
+              <span class="casa casa--guardar" aria-hidden="true">O</span>
+              <span class="casa" aria-hidden="true">E</span>
+              <span class="casa" aria-hidden="true">C</span>
+            </span>
+            <span class="estado">para emprestar</span>
+          </div>
+          <div class="projeto-topo-compacto">
+            <h3>Forma</h3>
+            <figure class="projeto-imagem">
+              <img src="assets/projetos/forma.jpg" alt="Tela inicial do Forma com indicadores de treino identificados na própria tela como dados de exemplo fictícios, como séries, prontidão e tempo de treino" width="1200" height="750" loading="lazy" decoding="async">
+            </figure>
+          </div>
+          <p class="frase">Um caderno de treino limpo e simples, feito para emprestar.</p>
+          <ul class="acoes">
+            <li><a class="btn-principal" href="https://lucasrangel89.github.io/Forma/" aria-label="Ver o projeto Forma">Ver o projeto</a></li>
+            <li><a class="btn-secundario" href="https://github.com/LucasRangel89/Forma" aria-label="Código do Forma">Código</a></li>
+          </ul>
+          <p class="link-irmao">Versão completa: <a href="#projeto-diario">Diário Berserker</a></p>
+          <details class="detalhe">
+            <summary>Ler mais</summary>
+            <dl>
+              <div>
+                <dt>Para quem foi feito</dt>
+                <dd>para conhecidos e amigos que querem um registro simples para manter os treinos anotados.</dd>
+              </div>
+              <div>
+                <dt>O problema que resolve</dt>
+                <dd>o Diário Berserker é completo, mas cheio de informações. O Forma é o contrário: visual enxuto, direto ao ponto, fácil de outra pessoa entender sem eu estar do lado explicando.</dd>
+              </div>
+              <div>
+                <dt>Estado atual</dt>
+                <dd>pronto para compartilhar. Ele é pouco usado por mim justamente porque nunca foi feito para mim — o uso é dos outros. Diário e Forma não são duplicação: são dois públicos, o pessoal completo e o limpo compartilhável.</dd>
+              </div>
+            </dl>
+          </details>
+        </article>
+
+        <article id="projeto-personacraft" class="projeto projeto--compacto">
+          <div class="projeto-meta">
+            <span class="marca" role="img" aria-label="Gestos: criar">
+              <span class="casa" aria-hidden="true">P</span>
+              <span class="casa" aria-hidden="true">O</span>
+              <span class="casa" aria-hidden="true">E</span>
+              <span class="casa casa--usar" aria-hidden="true">C</span>
+            </span>
+            <span class="estado">vitrine</span>
+          </div>
+          <div class="projeto-topo-compacto">
+            <h3>PersonaCraft</h3>
+            <figure class="projeto-imagem">
+              <img src="assets/projetos/personacraft.jpg" alt="Tela inicial vazia do PersonaCraft, com contadores zerados de personas criadas e entrevistas realizadas, e o campo de chave de acesso sem preenchimento" width="1200" height="750" loading="lazy" decoding="async">
+            </figure>
+          </div>
+          <p class="frase">Um laboratório para gerar pessoas fictícias e simular pesquisas — para gerar ideias, não para substituir gente de verdade.</p>
+          <ul class="acoes">
+            <li><a class="btn-principal" href="https://lucasrangel89.github.io/personacraft/" aria-label="Ver o projeto PersonaCraft">Ver o projeto</a></li>
+            <li><a class="btn-secundario" href="https://github.com/LucasRangel89/personacraft" aria-label="Código do PersonaCraft">Código</a></li>
+          </ul>
+          <p class="nota">para funcionar, ele pede que a pessoa use a própria chave de acesso a um serviço de IA.</p>
+          <details class="detalhe">
+            <summary>Ler mais</summary>
+            <dl>
+              <div>
+                <dt>Para quem foi feito</dt>
+                <dd>nasceu quando eu fazia um curso de design de experiência do usuário (UX) e percebi uma dor: nem sempre dá para entrevistar usuários reais no começo de uma ideia.</dd>
+              </div>
+              <div>
+                <dt>O problema que resolve</dt>
+                <dd>"resolver", entre aspas. É mais um brinquedo sério do que uma solução: ele gera perfis fictícios e entrevistas simuladas para levantar hipóteses e preencher lacunas de imaginação. O próprio projeto avisa, com todas as letras, que dado inventado gera hipótese — nunca substitui usuário real.</dd>
+              </div>
+              <div>
+                <dt>Estado atual</dt>
+                <dd>pronto como vitrine e laboratório de ideias. Não uso no dia a dia, e ele não precisa de um uso forçado para justificar existir: mostra como eu penso sobre os limites de uma ferramenta de IA.</dd>
+              </div>
+            </dl>
+          </details>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Grupo 4: Na fila -->
+    <section class="secao" aria-labelledby="fila-titulo">
+      <h2 id="fila-titulo" class="secao-titulo">Na fila</h2>
       <p class="abertura-secao">Estes projetos são esqueletos e estudos em andamento. Mostro todos com o estado real deles — sem fingir que estão prontos.</p>
+      <div class="grupo-lista">
 
-      <article class="projeto projeto--construcao">
-        <div class="projeto-topo"><span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5Z"/><circle cx="12" cy="12" r=".6" fill="currentColor"/></svg></span><h3>Gnose e Humanitas — estudo autodidata</h3></div>
-        <p class="frase">Dois livros digitais interativos em construção: trilhas organizadas para aprender, no meu ritmo.</p>
-        <dl>
-          <div>
-            <dt>Descrição</dt>
-            <dd>Gnose é um atlas de estudo sobre gnosticismo e esoterismo, com mapa de influências, glossário e cartões de revisão. Humanitas é um painel de estudos de ciências humanas, com trilhas por área.</dd>
+        <article id="projeto-gnose-humanitas" class="projeto--fila">
+          <div class="projeto-meta">
+            <span class="marca" role="img" aria-label="Gestos: preservar, organizar e estudar">
+              <span class="casa casa--guardar" aria-hidden="true">P</span>
+              <span class="casa casa--guardar" aria-hidden="true">O</span>
+              <span class="casa casa--usar" aria-hidden="true">E</span>
+              <span class="casa" aria-hidden="true">C</span>
+            </span>
+            <span class="estado">na fila</span>
           </div>
-          <div>
-            <dt>Estado atual, com honestidade</dt>
-            <dd>eu elaborei o esqueleto dos dois e adicionei os textos a que tinha acesso; ainda não tive a oportunidade de usá-los como aprendizagem de verdade, porque minha prioridade atual é estudar para concursos. Eles esperam uma brecha — e esperar, aqui, não é abandono: é fila. A ideia futura é enriquecê-los e ligá-los à minha Biblioteca, para cada ponto da trilha apontar para as obras que eu realmente tenho.</dd>
-          </div>
-        </dl>
-        <ul class="links">
-          <li><a href="https://github.com/LucasRangel89/Gnose">Código — Gnose</a></li>
-          <li><a href="https://github.com/LucasRangel89/humanitas">Código — Humanitas</a></li>
-          <li><a href="https://lucasrangel89.github.io/Gnose/">Ver Gnose</a></li>
-          <li><a href="https://lucasrangel89.github.io/humanitas/">Ver Humanitas</a></li>
-        </ul>
-      </article>
+          <h3>Gnose e Humanitas — estudo autodidata</h3>
+          <p class="frase">Dois livros digitais interativos em construção: trilhas organizadas para aprender, no meu ritmo.</p>
+          <ul class="acoes-lista">
+            <li>
+              <a class="btn-principal" href="https://lucasrangel89.github.io/Gnose/" aria-label="Ver Gnose">Ver Gnose</a>
+              <a class="btn-secundario" href="https://github.com/LucasRangel89/Gnose" aria-label="Código — Gnose">Código</a>
+            </li>
+            <li>
+              <a class="btn-principal" href="https://lucasrangel89.github.io/humanitas/" aria-label="Ver Humanitas">Ver Humanitas</a>
+              <a class="btn-secundario" href="https://github.com/LucasRangel89/humanitas" aria-label="Código — Humanitas">Código</a>
+            </li>
+          </ul>
+          <details class="detalhe">
+            <summary>Ler mais</summary>
+            <dl>
+              <div>
+                <dt>Descrição</dt>
+                <dd>Gnose é um atlas de estudo sobre gnosticismo e esoterismo, com mapa de influências, glossário e cartões de revisão. Humanitas é um painel de estudos de ciências humanas, com trilhas por área.</dd>
+              </div>
+              <div>
+                <dt>Estado atual, com honestidade</dt>
+                <dd>eu elaborei o esqueleto dos dois e adicionei os textos a que tinha acesso; ainda não tive a oportunidade de usá-los como aprendizagem de verdade, porque minha prioridade atual é estudar para concursos. Eles esperam uma brecha — e esperar, aqui, não é abandono: é fila. A ideia futura é enriquecê-los e ligá-los à minha Biblioteca, para cada ponto da trilha apontar para as obras que eu realmente tenho.</dd>
+              </div>
+            </dl>
+          </details>
+        </article>
 
-      <article class="projeto projeto--construcao">
-        <div class="projeto-topo"><span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><circle cx="6" cy="6" r="2.3"/><circle cx="18" cy="8" r="2.3"/><circle cx="10" cy="18" r="2.3"/><path d="M8.3 6.4 15.7 7.6M7.2 8.2l1.9 7.3M16.3 10.1l-4.6 5.8"/></svg></span><h3>Fluxo, Anima e Oráculo — três jeitos de analisar uma obra</h3></div>
-        <p class="frase">Um trio de ferramentas de análise com a mesma finalidade por meios diferentes.</p>
-        <dl>
-          <div>
-            <dt>Descrição</dt>
-            <dd>Fluxo disseca filmes e séries em etapas, separando fato de interpretação. Anima lê uma obra por oito lentes de análise, com fontes declaradas. Oráculo compara narrativas de muitas tradições e traça paralelos entre elas.</dd>
+        <article id="projeto-trio" class="projeto--fila">
+          <div class="projeto-meta">
+            <span class="marca" role="img" aria-label="Gestos: estudar e criar">
+              <span class="casa" aria-hidden="true">P</span>
+              <span class="casa" aria-hidden="true">O</span>
+              <span class="casa casa--usar" aria-hidden="true">E</span>
+              <span class="casa casa--usar" aria-hidden="true">C</span>
+            </span>
+            <span class="estado">nas brechas</span>
           </div>
-          <div>
-            <dt>Estado atual, com honestidade</dt>
-            <dd>os três existem e funcionam cada um do seu jeito. O que quero construir é a conexão entre eles: escolher uma obra uma única vez, selecionar quais dos três olhares entram na análise e juntar o resultado — que pode pousar no cartão da obra na minha Biblioteca, no espaço que já existe para tese e resumo. É projeto em construção, sem prazo: faço por prazer, nas brechas.</dd>
-          </div>
-        </dl>
-        <ul class="links">
-          <li><a href="https://github.com/LucasRangel89/fluxo">Código — Fluxo</a></li>
-          <li><a href="https://github.com/LucasRangel89/anima">Código — Anima</a></li>
-          <li><a href="https://github.com/LucasRangel89/oraculo">Código — Oráculo</a></li>
-          <li><a href="https://lucasrangel89.github.io/fluxo/">Ver Fluxo</a></li>
-          <li><a href="https://lucasrangel89.github.io/anima/">Ver Anima</a></li>
-          <li><a href="https://lucasrangel89.github.io/oraculo/">Ver Oráculo</a></li>
-        </ul>
-      </article>
+          <h3>Fluxo, Anima e Oráculo — três jeitos de analisar uma obra</h3>
+          <p class="frase">Um trio de ferramentas de análise com a mesma finalidade por meios diferentes.</p>
+          <ul class="acoes-lista">
+            <li>
+              <a class="btn-principal" href="https://lucasrangel89.github.io/fluxo/" aria-label="Ver Fluxo">Ver Fluxo</a>
+              <a class="btn-secundario" href="https://github.com/LucasRangel89/fluxo" aria-label="Código — Fluxo">Código</a>
+            </li>
+            <li>
+              <a class="btn-principal" href="https://lucasrangel89.github.io/anima/" aria-label="Ver Anima">Ver Anima</a>
+              <a class="btn-secundario" href="https://github.com/LucasRangel89/anima" aria-label="Código — Anima">Código</a>
+            </li>
+            <li>
+              <a class="btn-principal" href="https://lucasrangel89.github.io/oraculo/" aria-label="Ver Oráculo">Ver Oráculo</a>
+              <a class="btn-secundario" href="https://github.com/LucasRangel89/oraculo" aria-label="Código — Oráculo">Código</a>
+            </li>
+          </ul>
+          <details class="detalhe">
+            <summary>Ler mais</summary>
+            <dl>
+              <div>
+                <dt>Descrição</dt>
+                <dd>Fluxo disseca filmes e séries em etapas, separando fato de interpretação. Anima lê uma obra por oito lentes de análise, com fontes declaradas. Oráculo compara narrativas de muitas tradições e traça paralelos entre elas.</dd>
+              </div>
+              <div>
+                <dt>Estado atual, com honestidade</dt>
+                <dd>os três existem e funcionam cada um do seu jeito. O que quero construir é a conexão entre eles: escolher uma obra uma única vez, selecionar quais dos três olhares entram na análise e juntar o resultado — que pode pousar no cartão da obra na minha Biblioteca, no espaço que já existe para tese e resumo. É projeto em construção, sem prazo: faço por prazer, nas brechas.</dd>
+              </div>
+            </dl>
+          </details>
+        </article>
+
+      </div>
     </section>
+
   </main>
+
+  <div class="container separador-casas" aria-hidden="true">
+    <span class="marca marca--pequena">
+      <span class="casa casa--guardar">P</span>
+      <span class="casa casa--guardar">O</span>
+      <span class="casa casa--usar">E</span>
+      <span class="casa casa--usar">C</span>
+    </span>
+  </div>
 
   <footer class="container fechamento">
     <p>Estes projetos são pessoais. Alguns uso todos os dias; outros esperam a vez; outros foram feitos para amigos. Todos nasceram de uma ideia que eu quis tirar do papel — e mexer neles, de vez em quando, é também o meu jeito de descansar a cabeça.</p>
-    <p>Se quiser conversar sobre algum deles, meu GitHub é <a href="https://github.com/LucasRangel89">https://github.com/LucasRangel89</a></p>
+    <p>Se quiser conversar sobre algum deles, meu GitHub é <a href="https://github.com/LucasRangel89">github.com/LucasRangel89</a></p>
   </footer>
 </body>
 </html>
