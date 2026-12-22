@@ -14,6 +14,8 @@ PROJETOS = {
     "promptforge": "https://lucasrangel89.github.io/PromptForge/",
     "escritor-fantasma": "https://lucasrangel89.github.io/EscritorFantasma/",
     "forma": "https://lucasrangel89.github.io/Forma/",
+    "checklist-esqueletos": "https://lucasrangel89.github.io/checklist/#/skeletons",
+    "diario-registro": "https://lucasrangel89.github.io/diario/",
 }
 
 os.makedirs("telas-capturadas", exist_ok=True)
@@ -32,6 +34,9 @@ with sync_playwright() as pw:
             except Exception:
                 pass
         page.wait_for_timeout(3000)
+        if nome == "diario-registro":
+            page.evaluate("window.scrollBy(0, 340)")
+            page.wait_for_timeout(800)
         page.screenshot(path=dest)
         print(f"OK {nome} -> {dest} ({os.path.getsize(dest)} bytes)")
     browser.close()
