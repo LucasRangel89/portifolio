@@ -542,16 +542,19 @@ section[id] {
   margin: 0 0 16px;
 }
 
+/* Capturas 16:10 exibidas inteiras, sem corte lateral nem distorção.
+   O contain garante a imagem completa mesmo se alguma proporção mudar. */
 .projeto-imagem img {
   width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background-color: var(--ficha);
   border: 1px solid var(--fio);
   border-radius: 4px;
 }
 
 .projeto--compacto .projeto-imagem img {
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 10;
 }
 
 /* === Botões === */
@@ -864,7 +867,7 @@ section[id] {
   }
 
   .projeto--compacto .projeto-imagem img {
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 16 / 10;
   }
 }
 
