@@ -1,46 +1,56 @@
-"""Temporario: recaptura Diário e Enciclopédia Visual em janela larga (sem corte à direita).
-Roda no GitHub Actions e guarda os PNGs nesta branch."""
+"""Temporario (fase 2): captura os cartoes do portfolio servindo o repo local. Roda no GitHub Actions."""
+import functools
+import http.server
 import os
+import threading
 
 from playwright.sync_api import sync_playwright
 
-os.makedirs("telas-dois", exist_ok=True)
+PORT = 8000
+os.makedirs("telas-qacartao", exist_ok=True)
+
+handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=".")
+srv = http.server.ThreadingHTTPServer(("127.0.0.1", PORT), handler)
+threading.Thread(target=srv.serve_forever, daemon=True).start()
+print("servidor local no ar")
 
 
-def shot(page, nome):
-    dest = f"telas-dois/{nome}.png"
-    page.wait_for_timeout(600)
-    page.screenshot(path=dest)
-    print(f"OK {nome} ({os.path.getsize(dest)} bytes)")
+def capturar(page, prefixo):
+    page.goto(f"http://127.0.0.1:{PORT}/", wait_until="load", timeout=45000)
+    page.wait_for_timeout(2500)
+    figuras = page.locator(".projeto-imagem")
+    total = figuras.count()
+    print(f"{prefixo}: {total} figuras de projeto")
+    for i in range(total):
+        fig = figuras.nth(i)
+        fig.scroll_into_view_if_needed()
+        page.wait_for_timeout(900)
+        nome = f"{prefixo}-{i+1:02d}.png"
+        fig.screenshot(path=f"telas-qacartao/{nome}")
+        print("OK", nome)
+    info = page.evaluate("""() => ({
+      larguraInterna: window.innerWidth,
+      larguraRolagem: document.documentElement.scrollWidth,
+      rolagemHorizontal: document.documentElement.scrollWidth - window.innerWidth,
+      imagens: [...document.querySelectorAll('.projeto-imagem img')].map(img => {
+        const r = img.getBoundingClientRect();
+        return {
+          src: img.getAttribute('src').split('/').pop(),
+          largura: Math.round(r.width), altura: Math.round(r.height),
+          proporcao: +(r.width / r.height).toFixed(2),
+          completa: img.complete && img.naturalWidth > 0,
+        };
+      }),
+    })""")
+    print(prefixo, "QA:", info)
 
 
 with sync_playwright() as pw:
     browser = pw.chromium.launch(args=["--no-sandbox"])
-
-    # Diario em janela larga: formulario completo, sem truncar a coluna da direita.
-    page = browser.new_page(viewport={"width": 1920, "height": 1200})
-    try:
-        page.goto("https://lucasrangel89.github.io/diario/", wait_until="networkidle", timeout=45000)
-    except Exception as exc:
-        print("diario networkidle:", exc)
-    page.wait_for_timeout(3000)
-    shot(page, "diario-1920")
-    page.close()
-
-    # Enciclopedia Visual em duas larguras: o painel direito precisa caber inteiro.
-    for largura, altura, nome in [(1920, 1200, "encic-1920"), (1600, 1000, "encic-1600")]:
-        page = browser.new_page(viewport={"width": largura, "height": altura})
-        try:
-            page.goto(
-                "https://lucasrangel89.github.io/Enciclopedia-Visual/",
-                wait_until="networkidle",
-                timeout=45000,
-            )
-        except Exception as exc:
-            print(f"enciclopedia {largura} networkidle:", exc)
-        page.wait_for_timeout(3000)
-        shot(page, nome)
-        page.close()
-
+    desktop = browser.new_page(viewport={"width": 1280, "height": 900})
+    capturar(desktop, "desktop")
+    mobile = browser.new_page(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
+    capturar(mobile, "mobile")
     browser.close()
+srv.shutdown()
 print("capturas concluidas")
