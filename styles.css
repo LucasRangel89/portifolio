@@ -538,6 +538,16 @@ section[id] {
   margin-bottom: 16px;
 }
 
+/* Subtítulo curto junto ao nome: o que o projeto faz, de relance */
+.projeto-subtitulo {
+  font-family: var(--fonte-titulo);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--grafite);
+  margin: 0 0 8px;
+}
+
 .projeto-imagem {
   margin: 0 0 16px;
 }
