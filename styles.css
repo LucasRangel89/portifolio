@@ -872,6 +872,15 @@ section[id] {
     margin-bottom: 12px;
   }
 
+  .projeto--compacto .projeto-subtitulo {
+    grid-column: 1;
+  }
+
+  .projeto--compacto .projeto-topo-compacto .projeto-imagem {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
   .projeto--compacto .projeto-imagem {
     margin-bottom: 0;
   }
